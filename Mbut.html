@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Template Halaman Modern</title>
+  <meta name="description" content="Template HTML responsif sederhana dengan header, hero, fitur, dan footer.">
+  <style>
+    /* Reset sederhana */
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100% ;font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;line-height:1.5;color:#111}
+
+    /* Container */
+    .container{max-width:1100px;margin:0 auto;padding:1.25rem}
+
+    /* Header */
+    header{background:linear-gradient(90deg,#0ea5e9,#7c3aed);color:white}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:1rem 0}
+    .brand{font-weight:700;font-size:1.125rem;letter-spacing:0.2px}
+    .menu{display:flex;gap:1rem}
+    .menu a{color:rgba(255,255,255,0.95);text-decoration:none;padding:0.4rem 0.6rem;border-radius:6px}
+    .menu a:hover{background:rgba(255,255,255,0.08)}
+    .cta{background:white;color:#334155;padding:0.45rem 0.85rem;border-radius:8px;font-weight:600}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr;gap:1.25rem;padding:3rem 0}
+    .hero h1{font-size:clamp(1.6rem,4vw,2.4rem);margin-bottom:0.5rem}
+    .hero p{color:#334155;max-width:60ch}
+    .hero-actions{margin-top:1rem;display:flex;gap:0.75rem;flex-wrap:wrap}
+    .btn{padding:0.6rem 1rem;border-radius:8px;text-decoration:none;display:inline-block}
+    .btn-primary{background:#0ea5e9;color:white;font-weight:700}
+    .btn-outline{border:1px solid #0ea5e9;color:#0ea5e9;background:transparent}
+
+    /* Features */
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:2rem 0}
+    .card{background:white;border-radius:12px;padding:1rem;box-shadow:0 6px 18px rgba(16,24,40,0.06)}
+    .card h3{margin-bottom:0.5rem}
+    .card p{color:#475569;font-size:0.95rem}
+
+    /* Footer */
+    footer{padding:2rem 0;color:#64748b}
+    .footer-grid{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
+
+    /* Responsive small nav */
+    .nav-toggle{display:none}
+    @media (max-width:720px){
+      .menu{display:none;position:absolute;left:0;right:0;top:64px;background:linear-gradient(180deg,#0ea5e9,#7c3aed);padding:1rem;border-bottom-left-radius:10px;border-bottom-right-radius:10px}
+      .nav-toggle{display:block;background:transparent;border:0;color:white;font-weight:700}
+      .hero{padding:2rem 0}
+    }
+
+    /* Utilities */
+    .muted{color:#64748b}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Vito<span style="opacity:.85; font-weight:500">•Template</span></div>
+      <button class="nav-toggle" aria-expanded="false" onclick="toggleMenu()">Menu ▾</button>
+      <nav class="menu" id="mainMenu">
+        <a href="#home">Beranda</a>
+        <a href="#fitur">Fitur</a>
+        <a href="#kontak">Kontak</a>
+        <a class="cta" href="#download">Unduh</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="hero">
+      <div>
+        <h1>Template HTML responsif — siap pakai</h1>
+        <p>Buat halaman web sederhana dengan cepat. Template ini ringan, responsif, dan mudah dikustomisasi: ganti teks, warna, atau tata letak sesuai kebutuhan Anda.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#fitur">Mulai Sekarang</a>
+          <a class="btn btn-outline" href="#kontak">Hubungi Kami</a>
+        </div>
+      </div>
+      <div style="align-self:center;">
+        <!-- Contoh area visual (bisa diganti dengan gambar) -->
+        <div style="background:linear-gradient(180deg,#f8fafc,#eef2ff);padding:1rem;border-radius:12px;box-shadow:0 8px 24px rgba(15,23,42,0.06)">
+          <pre style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:0.8rem;margin:0;white-space:pre-wrap">&lt;header&gt;...&lt;/header&gt;</pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="fitur">
+      <h2 style="margin-bottom:0.75rem">Fitur Unggulan</h2>
+      <p class="muted" style="margin-bottom:1rem">Beberapa blok yang biasa dipakai dalam website modern.</p>
+      <div class="features">
+        <article class="card">
+          <h3>Responsif &amp; Ringan</h3>
+          <p>Dirancang agar tampil baik di ponsel, tablet, dan desktop dengan minimal dependensi.</p>
+        </article>
+        <article class="card">
+          <h3>Mudah Dikustom</h3>
+          <p>Ganti warna, font, atau urutkan ulang blok sesuai preferensi Anda dalam beberapa menit.</p>
+        </article>
+        <article class="card">
+          <h3>Form Kontak Sederhana</h3>
+          <p>Sudah ada contoh form yang bisa dihubungkan ke backend atau layanan email pihak ketiga.</p>
+        </article>
+        <article class="card">
+          <h3>Siap Diunduh</h3>
+          <p>Salin berkas ini menjadi <code>index.html</code> dan langsung buka di browser atau unggah ke server Anda.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="kontak">
+      <h2 style="margin-bottom:0.75rem">Kontak</h2>
+      <p class="muted" style="margin-bottom:1rem">Isi form di bawah untuk contoh interaksi sederhana (form ini tidak mengirim data tanpa backend).</p>
+
+      <form onsubmit="return handleSubmit(event)" style="max-width:640px;display:grid;gap:.75rem;background:#fff;padding:1rem;border-radius:10px;box-shadow:0 6px 18px rgba(15,23,42,0.06)">
+        <label>
+          <div style="font-weight:600;margin-bottom:.25rem">Nama</div>
+          <input type="text" name="nama" required placeholder="Nama lengkap" style="width:100%;padding:.6rem;border-radius:8px;border:1px solid #e6edf3">
+        </label>
+        <label>
+          <div style="font-weight:600;margin-bottom:.25rem">Email</div>
+          <input type="email" name="email" required placeholder="email@contoh.com" style="width:100%;padding:.6rem;border-radius:8px;border:1px solid #e6edf3">
+        </label>
+        <label>
+          <div style="font-weight:600;margin-bottom:.25rem">Pesan</div>
+          <textarea name="pesan" rows="4" placeholder="Tulis pesan..." style="width:100%;padding:.6rem;border-radius:8px;border:1px solid #e6edf3"></textarea>
+        </label>
+        <div style="display:flex;gap:.5rem;align-items:center">
+          <button class="btn btn-primary" type="submit">Kirim</button>
+          <button type="reset" class="btn btn-outline">Reset</button>
+          <div id="formMsg" class="muted" style="margin-left:auto;font-size:.95rem"></div>
+        </div>
+      </form>
+    </section>
+
+    <section id="download" style="margin-top:2rem">
+      <h2>Download / Gunakan</h2>
+      <p class="muted">Salin seluruh kode halaman ini ke berkas bernama <code>index.html</code> lalu buka di browser. Untuk publikasi, unggah ke hosting pilihan Anda.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong>Vito•Template</strong>
+          <div class="muted">Template gratis — modifikasi sesuka hati.</div>
+        </div>
+        <div class="muted">© " + new Date().getFullYear() + " • Semua hak dilindungi</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Toggle menu untuk layar kecil
+    function toggleMenu(){
+      const menu = document.getElementById('mainMenu');
+      const btn = document.querySelector('.nav-toggle');
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      if(menu.style.display === 'flex') menu.style.display = 'none';
+      else menu.style.display = 'flex';
+    }
+
+    // Contoh handling form (tanpa backend)
+    function handleSubmit(e){
+      e.preventDefault();
+      const form = e.target;
+      const nama = form.nama.value.trim();
+      const email = form.email.value.trim();
+      const pesan = form.pesan.value.trim();
+      const msg = document.getElementById('formMsg');
+      if(!nama || !email){
+        msg.textContent = 'Lengkapi nama dan email.';
+        return false;
+      }
+      msg.textContent = 'Terima kasih, pesan Anda tercatat (simulasi).';
+      form.reset();
+      setTimeout(()=> msg.textContent = '', 4000);
+      return false;
+    }
+  </script>
+</body>
+</html>

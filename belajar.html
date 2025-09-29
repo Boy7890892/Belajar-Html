@@ -1,0 +1,1081 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Title -->
+  <title>Universitas Harkat Negeri - Membentuk lulusan unggul berkarakter kepemimpinan yang dapat memberikan dampak nyata bagi masyarakat.</title>
+
+  <!-- Primary Meta Tags -->
+  <meta name="title" content="Universitas Harkat Negeri">
+  <meta name="description" content="Membentuk lulusan unggul berkarakter kepemimpinan yang dapat memberikan dampak nyata bagi masyarakat.">
+  <meta name="keywords" content="Universitas Harkat Negeri, universitas di Indonesia, perguruan tinggi, pendidikan, fakultas, program studi, kuliah">
+  <meta name="author" content="Universitas Harkat Negeri">
+  <meta name="robots" content="index, follow">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://harkatnegeri.ac.id">
+  <meta property="og:title" content="Universitas Harkat Negeri">
+  <meta property="og:description" content="Membentuk lulusan unggul berkarakter kepemimpinan yang dapat memberikan dampak nyata bagi masyarakat.">
+  <meta property="og:image" content="https://harkatnegeri.ac.id/img/fb-cover-default.jpg">
+  <meta property="og:site_name" content="Universitas Harkat Negeri">
+  <meta property="og:locale" content="id_ID">
+  <meta name="facebook-domain-verification" content="auu4zigca3dnjqgqhjyvk9egksftsq">
+
+  <!-- Favicon -->
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.bunny.net">
+  <link href="https://fonts.bunny.net/css?family=poppins:400,500,600" rel="stylesheet" />
+
+  <!-- Styles / Scripts -->
+          <link rel="stylesheet" href="https://harkatnegeri.ac.id/build/assets/app-DmKgZZtz.css" id="css">
+    <script type="module" src="https://harkatnegeri.ac.id/build/assets/app-C8KIPubY.js" id="js"></script>
+  </head>
+<body>
+  
+  <div class="relative">
+    <header id="header-bar" class="fixed top-0 left-0 w-full z-40">
+      <div class="w-full flex justify-end gap-3 bg-red-800 p-2 px-4 lg:px-8 overflow-x-scroll md:overflow-visible">
+                                                                                        <a href="https://harkatnegeri.ac.id" class="p-1 px-6 border border-white rounded text-xs text-white hover:bg-beige-400 hover:text-red-800 block">Umum</a>
+                                <a href="https://harkatnegeri.ac.id/kemahasiswaan" class="p-1 px-6 border border-white rounded text-xs text-white hover:bg-beige-400 hover:text-red-800 block">Mahasiswa</a>
+                                <a href="https://harkatnegeri.ac.id" class="p-1 px-6 border border-white rounded text-xs text-white hover:bg-beige-400 hover:text-red-800 block">Dosen</a>
+                      </div>
+      <div class="w-full flex justify-between items-center bg-red-700">
+        <div class="pl-6 lg:pl-12">
+          <a href="https://harkatnegeri.ac.id">
+            <img 
+              src="https://harkatnegeri.ac.id/img/logo-unhn-new.svg" 
+              alt="Universitas Harkat Negeri" 
+              class="w-auto h-8 hidden sm:block"
+            />
+            <img 
+              src="https://harkatnegeri.ac.id/img/uhn-logo.svg" 
+              alt="Universitas Harkat Negeri" 
+              class="w-auto h-8 block sm:hidden"
+            />
+          </a>
+        </div>
+        <div class="flex">
+          <div class="relative p-5 px-3 lg:px-8 button-header-bar">
+            <button id="showDropdownLang" type="button" class="p-0 bg-transparent flex gap-3 text-white font-medium cursor-pointer">
+              <i data-lucide="globe"></i>
+              <span id="langActive" class="hidden lg:block">Indonesia</span>
+            </button>
+            <div id="dropdownLang" class="absolute top-15 right-0 md:right-5 z-50 flex-col min-w-[150px] hidden">
+              <a href="javascript:void(0)" class="p-2 px-5 bg-red-700 border-b border-red-900 hover:bg-red-500 text-white change-language" data-id="id">Indonesia</a>
+              <a href="javascript:void(0)" class="p-2 px-5 bg-red-700 border-b border-red-900 hover:bg-red-500 text-white change-language"  data-id="en">English</a>
+            </div>
+          </div>
+          <div class="bg-red-700 p-5 px-3 lg:px-8 button-header-bar">
+            <button id="showSearch" type="button" class="p-0 bg-transparent flex gap-3 text-white font-medium cursor-pointer">
+              <i data-lucide="search"></i>
+              <span class="hidden lg:block">Search</span>
+            </button>
+            <form id="formSearch" action="https://harkatnegeri.ac.id/search" method="GET" class="fixed top-25 left-0 bg-red-700 p-5 border-t border-red-800 lg:relative lg:top-0 lg:p-0 lg:border-0 hidden gap-3 text-white w-full lg:min-w-sm">
+              <i data-lucide="search"></i>
+              <input id="inputSearch" type="text" name="keyword" placeholder="Ketik kata kunci" class="w-full border-0 bg-transparent text-white focus:ring-0 focus:outline-0" autofocus="true" />
+              <button type="button" id="closeSearch" class="p-0 bg-transparent flex gap-3 text-white font-medium cursor-pointer">
+                <i data-lucide="x"></i>
+              </button>
+            </form>
+          </div>
+          <div class="bg-red-900 p-5 lg:px-8 button-header-bar">
+            <button id="menu-button-nav" type="button" class="p-0 bg-transparent flex gap-3 text-white font-medium cursor-pointer">
+              <i data-lucide="menu"></i>
+              <span class="hidden lg:block">Menu</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="fixed bottom-10 right-10 z-20 flex flex-col md:flex-row items-center justify-center sm:justify-end gap-5">
+      <a 
+        href="https://pmb.harkatnegeri.ac.id/" 
+        class="flex items-center justify-center md:justify-start gap-3 p-1 px-4 rounded bg-red-700 hover:bg-red-500 text-beige-200 text-sm w-full md:w-fit shadow-2xl"
+      >
+        <i data-lucide="arrow-right" class="w-4"></i>
+        <span>Daftar Sekarang</span>
+      </a>
+    </div>
+
+    <div id="main-menu-nav" class="fixed top-0 left-0 w-full z-50 main-menu-nav">
+      <div class="relative w-full h-full">
+        <div class="w-full absolute top-0 left-0 z-20">
+          <div class="w-full flex justify-between items-center px-6 lg:px-12 pt-7">
+            <div class="block">
+              <a href="https://harkatnegeri.ac.id">
+                <img 
+                  src="https://harkatnegeri.ac.id/img/logo-unhn-new.svg" 
+                  alt="Universitas Harkat Negeri" 
+                  class="w-auto h-10 hidden sm:block"
+                />
+                <img 
+                  src="https://harkatnegeri.ac.id/img/uhn-logo.svg" 
+                  alt="Universitas Harkat Negeri" 
+                  class="w-auto h-10 block sm:hidden"
+                />
+              </a>
+            </div>
+            <div class="block">
+              <button id="close-button-nav" type="button" class="p-0 bg-transparent flex gap-3 text-white font-medium cursor-pointer">
+                <i data-lucide="circle-x"></i>
+                <span class="hidden lg:block">Close</span>
+              </button>
+            </div>
+          </div>
+          <div id="parent-menu-nav" class="w-fit flex flex-row gap-10 py-14 parent-menu-nav">
+            <div class="w-screen lg:w-4/12 px-6 lg:px-12">
+              <div id="mainmenu-nav" class="flex flex-col justify-between h-full gap-8">
+                                <div class="block relative">
+                  <a 
+                                        href="javascript:void(0)" 
+                                        class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold py-1 underline-slide item-menu-nav"
+                                        data-target="tentang-kami-menu" 
+                                        style="transition-delay: 0.20s;"
+                  >Tentang Kami</a>
+                </div>
+                                <div class="block relative">
+                  <a 
+                                        href="javascript:void(0)" 
+                                        class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold py-1 underline-slide item-menu-nav"
+                                        data-target="akademik-menu" 
+                                        style="transition-delay: 0.20s;"
+                  >Akademik</a>
+                </div>
+                                <div class="block relative">
+                  <a 
+                                        href="javascript:void(0)" 
+                                        class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold py-1 underline-slide item-menu-nav"
+                                        data-target="kemahasiswaan-menu" 
+                                        style="transition-delay: 0.20s;"
+                  >Kemahasiswaan</a>
+                </div>
+                                <div class="block relative">
+                  <a 
+                                        href="javascript:void(0)" 
+                                        class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold py-1 underline-slide item-menu-nav"
+                                        data-target="penelitian-dan-pengabdian-menu" 
+                                        style="transition-delay: 0.20s;"
+                  >Penelitian dan Pengabdian</a>
+                </div>
+                                <div class="block relative">
+                  <a 
+                                        href="https://pmb.harkatnegeri.ac.id/"
+                                        class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold py-1 underline-slide item-menu-nav"
+                                        style="transition-delay: 0.20s;"
+                  >Penerimaan Mahasiswa Baru (PMB)</a>
+                </div>
+                                <div class="block relative">
+                  <a 
+                                        href="javascript:void(0)" 
+                                        class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold py-1 underline-slide item-menu-nav"
+                                        data-target="layanan-daring-menu" 
+                                        style="transition-delay: 0.20s;"
+                  >Layanan Daring</a>
+                </div>
+                              </div>
+            </div>
+            <div class="w-screen lg:w-4/12 px-6 lg:px-12">
+              <button 
+                id="back-to-mainmenu"
+                type="button" 
+                class="bg-transparent p-0 text-gray-500 hover:text-white flex gap-2 items-center lg:hidden mb-5 cursor-pointer"
+              >
+                <i data-lucide="circle-arrow-left"></i>
+                <span>Kembali</span>
+              </button>
+                            <div id="tentang-kami-menu" class="flex flex-col h-full gap-7 submenu-div">
+                <div class="block">
+                  <a 
+                                        href="https://harkatnegeri.ac.id/tentang-kami" 
+                                        class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                  >
+                    <span>Tentang Kami</span>
+                    <i data-lucide="move-right" class="inline"></i>
+                  </a>
+                </div>
+
+                                                <div class="block">
+                  <a 
+                                                                href="https://harkatnegeri.ac.id/visi-misi" 
+                                                              class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" 
+                    data-target="visi-dan-misi-menu" 
+                    style="transition-delay: 0.24s;"
+                  >
+                    Visi dan Misi
+                                      </a>
+                </div>
+                                <div class="block">
+                  <a 
+                                                                href="https://harkatnegeri.ac.id/sejarah-universitas" 
+                                                              class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" 
+                    data-target="sejarah-universitas-menu" 
+                    style="transition-delay: 0.24s;"
+                  >
+                    Sejarah Universitas
+                                      </a>
+                </div>
+                                <div class="block">
+                  <a 
+                                                                href="https://harkatnegeri.ac.id/struktur-organisasi" 
+                                                              class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" 
+                    data-target="struktur-organisasi-menu" 
+                    style="transition-delay: 0.24s;"
+                  >
+                    Struktur Organisasi
+                                      </a>
+                </div>
+                                <div class="block">
+                  <a 
+                                                                href="https://harkatnegeri.ac.id/pimpinan-universitas" 
+                                                              class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" 
+                    data-target="pimpinan-universitas-menu" 
+                    style="transition-delay: 0.24s;"
+                  >
+                    Pimpinan Universitas
+                                      </a>
+                </div>
+                                <div class="block">
+                  <a 
+                                                                href="https://harkatnegeri.ac.id/fasilitas-kampus" 
+                                                              class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" 
+                    data-target="fasilitas-kampus-menu" 
+                    style="transition-delay: 0.24s;"
+                  >
+                    Fasilitas Kampus
+                                      </a>
+                </div>
+                                <div class="block">
+                  <a 
+                                                                href="https://harkatnegeri.ac.id/galeri" 
+                                                              class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" 
+                    data-target="galeri-menu" 
+                    style="transition-delay: 0.24s;"
+                  >
+                    Galeri
+                                      </a>
+                </div>
+                                              </div>
+                            <div id="akademik-menu" class="flex flex-col h-full gap-7 submenu-div">
+                <div class="block">
+                  <a 
+                                        href="https://harkatnegeri.ac.id/akademik" 
+                                        class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                  >
+                    <span>Akademik</span>
+                    <i data-lucide="move-right" class="inline"></i>
+                  </a>
+                </div>
+
+                                                <div class="block">
+                  <a 
+                                                                href="https://harkatnegeri.ac.id/fakultas-dan-program-studi" 
+                                                              class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" 
+                    data-target="fakultas-dan-program-studi-menu" 
+                    style="transition-delay: 0.24s;"
+                  >
+                    Fakultas dan Program Studi
+                                      </a>
+                </div>
+                                <div class="block">
+                  <a 
+                                                                href="https://harkatnegeri.ac.id/kalendar-akademik" 
+                                                              class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" 
+                    data-target="kalendar-akademik-menu" 
+                    style="transition-delay: 0.24s;"
+                  >
+                    Kalendar Akademik
+                                      </a>
+                </div>
+                                <div class="block">
+                  <a 
+                                                                href="https://harkatnegeri.ac.id/akreditasi" 
+                                                              class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" 
+                    data-target="akreditasi-menu" 
+                    style="transition-delay: 0.24s;"
+                  >
+                    Akreditasi
+                                      </a>
+                </div>
+                                              </div>
+                            <div id="kemahasiswaan-menu" class="flex flex-col h-full gap-7 submenu-div">
+                <div class="block">
+                  <a 
+                                        href="https://harkatnegeri.ac.id/kemahasiswaan" 
+                                        class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                  >
+                    <span>Kemahasiswaan</span>
+                    <i data-lucide="move-right" class="inline"></i>
+                  </a>
+                </div>
+
+                                                <div class="block">
+                  <a 
+                                                                href="https://harkatnegeri.ac.id/unit-kegiatan-mahasiswa" 
+                                                              class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" 
+                    data-target="unit-kegiatan-mahasiswa-menu" 
+                    style="transition-delay: 0.24s;"
+                  >
+                    Unit Kegiatan Mahasiswa
+                                      </a>
+                </div>
+                                <div class="block">
+                  <a 
+                                                                href="https://harkatnegeri.ac.id/layanan-konseling" 
+                                                              class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" 
+                    data-target="layanan-konseling-menu" 
+                    style="transition-delay: 0.24s;"
+                  >
+                    Layanan Konseling
+                                      </a>
+                </div>
+                                <div class="block">
+                  <a 
+                                                                href="https://harkatnegeri.ac.id/informasi-alumni" 
+                                                              class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" 
+                    data-target="informasi-alumni-menu" 
+                    style="transition-delay: 0.24s;"
+                  >
+                    Informasi Alumni
+                                      </a>
+                </div>
+                                              </div>
+                            <div id="penelitian-dan-pengabdian-menu" class="flex flex-col h-full gap-7 submenu-div">
+                <div class="block">
+                  <a 
+                                        href="https://harkatnegeri.ac.id/penelitian-dan-pengabdian" 
+                                        class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                  >
+                    <span>Penelitian dan Pengabdian</span>
+                    <i data-lucide="move-right" class="inline"></i>
+                  </a>
+                </div>
+
+                                                <div class="block">
+                  <a 
+                                                                href="https://harkatnegeri.ac.id/#" 
+                                                              class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" 
+                    data-target="penelitian-dan-publikasi-ilmiah-menu" 
+                    style="transition-delay: 0.24s;"
+                  >
+                    Penelitian dan Publikasi Ilmiah
+                                      </a>
+                </div>
+                                <div class="block">
+                  <a 
+                                                                href="https://harkatnegeri.ac.id/#" 
+                                                              class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" 
+                    data-target="pengabdian-masyarakat-menu" 
+                    style="transition-delay: 0.24s;"
+                  >
+                    Pengabdian Masyarakat
+                                      </a>
+                </div>
+                                              </div>
+                            <div id="penerimaan-mahasiswa-baru-pmb-menu" class="flex flex-col h-full gap-7 submenu-div">
+                <div class="block">
+                  <a 
+                                        href="https://pmb.harkatnegeri.ac.id/" 
+                                        class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                  >
+                    <span>Penerimaan Mahasiswa Baru (PMB)</span>
+                    <i data-lucide="move-right" class="inline"></i>
+                  </a>
+                </div>
+
+                              </div>
+                            <div id="layanan-daring-menu" class="flex flex-col h-full gap-7 submenu-div">
+                <div class="block">
+                  <a 
+                                        href="https://harkatnegeri.ac.id/#" 
+                                        class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                  >
+                    <span>Layanan Daring</span>
+                    <i data-lucide="move-right" class="inline"></i>
+                  </a>
+                </div>
+
+                                                <div class="block">
+                  <a 
+                                                                href="https://harkatnegeri.ac.id/#" 
+                                                              class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" 
+                    data-target="e-learninglms-menu" 
+                    style="transition-delay: 0.24s;"
+                  >
+                    E-Learning/LMS
+                                      </a>
+                </div>
+                                <div class="block">
+                  <a 
+                                                                href="https://harkatnegeri.ac.id/#" 
+                                                              class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" 
+                    data-target="siakad-menu" 
+                    style="transition-delay: 0.24s;"
+                  >
+                    SIAKAD
+                                      </a>
+                </div>
+                                <div class="block">
+                  <a 
+                                                                href="https://harkatnegeri.ac.id/#" 
+                                                              class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" 
+                    data-target="e-library-menu" 
+                    style="transition-delay: 0.24s;"
+                  >
+                    E-Library
+                                      </a>
+                </div>
+                                <div class="block">
+                  <a 
+                                                                href="https://harkatnegeri.ac.id/#" 
+                                                              class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" 
+                    data-target="tracer-study-menu" 
+                    style="transition-delay: 0.24s;"
+                  >
+                    Tracer Study
+                                      </a>
+                </div>
+                                              </div>
+                          </div>
+            <div class="w-screen lg:w-4/12 px-6 lg:px-12">
+              <button 
+                id="back-to-submenu"
+                type="button" 
+                class="bg-transparent p-0 text-gray-500 hover:text-white flex gap-2 items-center lg:hidden mb-5 cursor-pointer"
+              >
+                <i data-lucide="circle-arrow-left"></i>
+                <span>Kembali</span>
+              </button>
+                                                                  <div id="visi-dan-misi-menu" class="flex flex-col h-full gap-7 submenu-child-div">
+                    <div class="block">
+                      <a 
+                                                href="https://harkatnegeri.ac.id/visi-misi" 
+                                                class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                      >
+                        <span>Visi dan Misi</span>
+                        <i data-lucide="move-right" class="inline"></i>
+                      </a>
+                    </div>
+
+                                      </div>
+                                    <div id="sejarah-universitas-menu" class="flex flex-col h-full gap-7 submenu-child-div">
+                    <div class="block">
+                      <a 
+                                                href="https://harkatnegeri.ac.id/sejarah-universitas" 
+                                                class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                      >
+                        <span>Sejarah Universitas</span>
+                        <i data-lucide="move-right" class="inline"></i>
+                      </a>
+                    </div>
+
+                                      </div>
+                                    <div id="struktur-organisasi-menu" class="flex flex-col h-full gap-7 submenu-child-div">
+                    <div class="block">
+                      <a 
+                                                href="https://harkatnegeri.ac.id/struktur-organisasi" 
+                                                class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                      >
+                        <span>Struktur Organisasi</span>
+                        <i data-lucide="move-right" class="inline"></i>
+                      </a>
+                    </div>
+
+                                      </div>
+                                    <div id="pimpinan-universitas-menu" class="flex flex-col h-full gap-7 submenu-child-div">
+                    <div class="block">
+                      <a 
+                                                href="https://harkatnegeri.ac.id/pimpinan-universitas" 
+                                                class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                      >
+                        <span>Pimpinan Universitas</span>
+                        <i data-lucide="move-right" class="inline"></i>
+                      </a>
+                    </div>
+
+                                      </div>
+                                    <div id="fasilitas-kampus-menu" class="flex flex-col h-full gap-7 submenu-child-div">
+                    <div class="block">
+                      <a 
+                                                href="https://harkatnegeri.ac.id/fasilitas-kampus" 
+                                                class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                      >
+                        <span>Fasilitas Kampus</span>
+                        <i data-lucide="move-right" class="inline"></i>
+                      </a>
+                    </div>
+
+                                      </div>
+                                    <div id="galeri-menu" class="flex flex-col h-full gap-7 submenu-child-div">
+                    <div class="block">
+                      <a 
+                                                href="https://harkatnegeri.ac.id/galeri" 
+                                                class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                      >
+                        <span>Galeri</span>
+                        <i data-lucide="move-right" class="inline"></i>
+                      </a>
+                    </div>
+
+                                      </div>
+                                                                                                    <div id="fakultas-dan-program-studi-menu" class="flex flex-col h-full gap-7 submenu-child-div">
+                    <div class="block">
+                      <a 
+                                                href="https://harkatnegeri.ac.id/fakultas-dan-program-studi" 
+                                                class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                      >
+                        <span>Fakultas dan Program Studi</span>
+                        <i data-lucide="move-right" class="inline"></i>
+                      </a>
+                    </div>
+
+                                      </div>
+                                    <div id="kalendar-akademik-menu" class="flex flex-col h-full gap-7 submenu-child-div">
+                    <div class="block">
+                      <a 
+                                                href="https://harkatnegeri.ac.id/kalendar-akademik" 
+                                                class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                      >
+                        <span>Kalendar Akademik</span>
+                        <i data-lucide="move-right" class="inline"></i>
+                      </a>
+                    </div>
+
+                                      </div>
+                                    <div id="akreditasi-menu" class="flex flex-col h-full gap-7 submenu-child-div">
+                    <div class="block">
+                      <a 
+                                                href="https://harkatnegeri.ac.id/akreditasi" 
+                                                class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                      >
+                        <span>Akreditasi</span>
+                        <i data-lucide="move-right" class="inline"></i>
+                      </a>
+                    </div>
+
+                                      </div>
+                                                                                                    <div id="unit-kegiatan-mahasiswa-menu" class="flex flex-col h-full gap-7 submenu-child-div">
+                    <div class="block">
+                      <a 
+                                                href="https://harkatnegeri.ac.id/unit-kegiatan-mahasiswa" 
+                                                class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                      >
+                        <span>Unit Kegiatan Mahasiswa</span>
+                        <i data-lucide="move-right" class="inline"></i>
+                      </a>
+                    </div>
+
+                                      </div>
+                                    <div id="layanan-konseling-menu" class="flex flex-col h-full gap-7 submenu-child-div">
+                    <div class="block">
+                      <a 
+                                                href="https://harkatnegeri.ac.id/layanan-konseling" 
+                                                class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                      >
+                        <span>Layanan Konseling</span>
+                        <i data-lucide="move-right" class="inline"></i>
+                      </a>
+                    </div>
+
+                                      </div>
+                                    <div id="informasi-alumni-menu" class="flex flex-col h-full gap-7 submenu-child-div">
+                    <div class="block">
+                      <a 
+                                                href="https://harkatnegeri.ac.id/informasi-alumni" 
+                                                class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                      >
+                        <span>Informasi Alumni</span>
+                        <i data-lucide="move-right" class="inline"></i>
+                      </a>
+                    </div>
+
+                                      </div>
+                                                                                                    <div id="penelitian-dan-publikasi-ilmiah-menu" class="flex flex-col h-full gap-7 submenu-child-div">
+                    <div class="block">
+                      <a 
+                                                href="https://harkatnegeri.ac.id/#" 
+                                                class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                      >
+                        <span>Penelitian dan Publikasi Ilmiah</span>
+                        <i data-lucide="move-right" class="inline"></i>
+                      </a>
+                    </div>
+
+                                      </div>
+                                    <div id="pengabdian-masyarakat-menu" class="flex flex-col h-full gap-7 submenu-child-div">
+                    <div class="block">
+                      <a 
+                                                href="https://harkatnegeri.ac.id/#" 
+                                                class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                      >
+                        <span>Pengabdian Masyarakat</span>
+                        <i data-lucide="move-right" class="inline"></i>
+                      </a>
+                    </div>
+
+                                      </div>
+                                                                                                                                  <div id="e-learninglms-menu" class="flex flex-col h-full gap-7 submenu-child-div">
+                    <div class="block">
+                      <a 
+                                                href="https://harkatnegeri.ac.id/#" 
+                                                class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                      >
+                        <span>E-Learning/LMS</span>
+                        <i data-lucide="move-right" class="inline"></i>
+                      </a>
+                    </div>
+
+                                      </div>
+                                    <div id="siakad-menu" class="flex flex-col h-full gap-7 submenu-child-div">
+                    <div class="block">
+                      <a 
+                                                href="https://harkatnegeri.ac.id/#" 
+                                                class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                      >
+                        <span>SIAKAD</span>
+                        <i data-lucide="move-right" class="inline"></i>
+                      </a>
+                    </div>
+
+                                      </div>
+                                    <div id="e-library-menu" class="flex flex-col h-full gap-7 submenu-child-div">
+                    <div class="block">
+                      <a 
+                                                href="https://harkatnegeri.ac.id/#" 
+                                                class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                      >
+                        <span>E-Library</span>
+                        <i data-lucide="move-right" class="inline"></i>
+                      </a>
+                    </div>
+
+                                      </div>
+                                    <div id="tracer-study-menu" class="flex flex-col h-full gap-7 submenu-child-div">
+                    <div class="block">
+                      <a 
+                                                href="https://harkatnegeri.ac.id/#" 
+                                                class="text-gray-500 hover:text-white text-3xl lg:text-4xl font-semibold opacity-50 hover:opacity-100 py-1 underline-slide item-submenu-nav" style="transition-delay: 0.20s;"
+                      >
+                        <span>Tracer Study</span>
+                        <i data-lucide="move-right" class="inline"></i>
+                      </a>
+                    </div>
+
+                                      </div>
+                                                            </div>
+          </div>
+        </div>
+
+        <img 
+          src="https://harkatnegeri.ac.id/storage/d70d85756b674c8566fd7f66235e17b9dc4f8423.jpg" 
+          alt="campus-building" 
+          class="w-full h-full object-cover"
+        />
+        <div class="w-full h-full absolute top-0 left-0 z-10 bg-black opacity-80"></div>
+      </div>
+    </div>
+
+    
+<section class="relative w-full h-screen">
+  <img 
+    src="https://harkatnegeri.ac.id/storage/images/tag_line_bg1755508931.jpg" 
+    alt="images/tag_line_bg1755508931.jpg" 
+    class="w-full h-full object-cover" 
+  />
+  <div class="w-full h-full absolute top-0 left-0 z-10 bg-linear-to-b via-black via-100%"></div>
+  <div class="w-full h-full absolute top-0 left-0 z-20 bg-linear-to-t via-black via-100% opacity-40"></div>
+
+  <div class="w-full h-full absolute top-0 left-0 z-30">
+    <div class="w-full flex flex-col items-center h-full justify-center">
+      <div class="lg:w-8/12 mx-auto px-5 flex flex-col items-center">
+        <h1 class="text-5xl md:text-6xl lg:text-7xl text-white font-bold leading-tight text-center mb-5" data-aos="fade-up" data-aos-delay="200">Shaping Future Leaders</h1>
+        <p class="text-white text-2xl text-center" data-aos="fade-up" data-aos-delay="400">Membentuk lulusan unggul berkarakter kepemimpinan yang dapat memberikan dampak nyata bagi masyarakat.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="relative w-full lg:w-[130%] py-12 overflow-hidden lg:ml-[-15%]">
+  <div class="w-full px-6 lg:px-48 xl:px-68">
+    <div class="flex flex-col lg:flex-row justify-between gap-5 md:items-center">
+      <h2 class="text-3xl md:text-4xl font-bold text-red-700 m-0" data-aos="fade-up" data-aos-delay="200">Kabar Harkat Negeri</h2>
+      <h4 class="text-base font-semibold text-red-700 m-0" data-aos="fade-up" data-aos-delay="200">Berita dan kontribusi terkini Universitas Harkat Negeri</h4>
+    </div>
+  </div>
+  <div class="swiper swiper-news my-5 lg:mt-32 lg:mb-28 w-full lg:scale-125" data-aos="fade-up" data-aos-delay="400">
+    <div class="swiper-wrapper">
+            <div class="swiper-slide transition-all duration-500 ease-in-out scale-90">
+        <div class="w-full rounded-xl overflow-hidden">
+          <img src="https://harkatnegeri.ac.id/storage/images/article_Universitas_Harkat_Negeri_Luncurkan_Pusat_Inovasi_Peradaban.jpg" alt="images/article_Universitas_Harkat_Negeri_Luncurkan_Pusat_Inovasi_Peradaban.jpg" class="w-full h-96 relative object-cover" />
+          <div class="absolute bottom-0 z-10 w-full p-5 rounded-b-xl bg-gradient-to-b from-transparent to-black">
+            <div class="flex flex-col lg:flex-row justify-between lg:items-end gap-0 lg:gap-12 xl:gap-42 text-sm">
+              <div class="flex flex-col gap-2 w-full lg:w-6/12">
+                <h3 class="text-white font-semibold leading- m-0 text-xl">Universitas Harkat Negeri Luncurkan Pusat Inovasi Peradaban</h3>
+                <p class="text-white m-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+              </div>
+              <div class="w-full lg:w-6/12 flex justify-end">
+                <p>
+                  <a href="https://harkatnegeri.ac.id/berita/universitas-harkat-negeri-luncurkan-pusat-inovasi-peradaban-68b5258aa5c3d" class="text-white underline text-xs text-right">
+                    <i data-lucide="arrow-right" class="w-3 inline"></i> 
+                    <span>Jelajahi lebih lanjut</span>
+                  </a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+            <div class="swiper-slide transition-all duration-500 ease-in-out scale-90">
+        <div class="w-full rounded-xl overflow-hidden">
+          <img src="https://harkatnegeri.ac.id/storage/images/article_Rektor_Universitas_Harkat_Negeri_Sambut_Mahasiswa_Baru:_Kalian_Adalah_Pemimpin_Masa_Depan.jpg" alt="images/article_Rektor_Universitas_Harkat_Negeri_Sambut_Mahasiswa_Baru:_Kalian_Adalah_Pemimpin_Masa_Depan.jpg" class="w-full h-96 relative object-cover" />
+          <div class="absolute bottom-0 z-10 w-full p-5 rounded-b-xl bg-gradient-to-b from-transparent to-black">
+            <div class="flex flex-col lg:flex-row justify-between lg:items-end gap-0 lg:gap-12 xl:gap-42 text-sm">
+              <div class="flex flex-col gap-2 w-full lg:w-6/12">
+                <h3 class="text-white font-semibold leading- m-0 text-xl">Rektor Universitas Harkat Negeri Sambut Mahasiswa Baru: Kalian Adalah Pemimpin Masa Depan</h3>
+                <p class="text-white m-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+              </div>
+              <div class="w-full lg:w-6/12 flex justify-end">
+                <p>
+                  <a href="https://harkatnegeri.ac.id/berita/rektor-universitas-harkat-negeri-sambut-mahasiswa-baru-kalian-adalah-pemimpin-masa-depan-68be7b156cfb9" class="text-white underline text-xs text-right">
+                    <i data-lucide="arrow-right" class="w-3 inline"></i> 
+                    <span>Jelajahi lebih lanjut</span>
+                  </a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+            <div class="swiper-slide transition-all duration-500 ease-in-out scale-90">
+        <div class="w-full rounded-xl overflow-hidden">
+          <img src="https://harkatnegeri.ac.id/storage/images/article_Arah_Akademikmu_dimulai_disini.png" alt="images/article_Arah_Akademikmu_dimulai_disini.png" class="w-full h-96 relative object-cover" />
+          <div class="absolute bottom-0 z-10 w-full p-5 rounded-b-xl bg-gradient-to-b from-transparent to-black">
+            <div class="flex flex-col lg:flex-row justify-between lg:items-end gap-0 lg:gap-12 xl:gap-42 text-sm">
+              <div class="flex flex-col gap-2 w-full lg:w-6/12">
+                <h3 class="text-white font-semibold leading- m-0 text-xl">Arah Akademikmu dimulai disini</h3>
+                <p class="text-white m-0">Temukan program yang sesuai dengan minat dan tujuan karirmu.</p>
+              </div>
+              <div class="w-full lg:w-6/12 flex justify-end">
+                <p>
+                  <a href="https://harkatnegeri.ac.id/berita/arah-akademikmu-dimulai-disini-68b2d8b94aced" class="text-white underline text-xs text-right">
+                    <i data-lucide="arrow-right" class="w-3 inline"></i> 
+                    <span>Jelajahi lebih lanjut</span>
+                  </a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+          </div>
+    <div class="swiper-pagination"></div>
+  </div>
+  <div class="flex justify-center" data-aos="fade-up" data-aos-delay="400">
+    <a 
+      href="https://harkatnegeri.ac.id/berita" 
+      class="flex items-center gap-3 p-2 px-4 rounded bg-red-700 hover:bg-red-500 text-beige-200"
+    >
+      <i data-lucide="arrow-right" class="w-4"></i>
+      <span>Baca Berita Lainnya</span>
+    </a>
+  </div>
+</section>
+
+<section class="relative hidden">
+  <img 
+    src="https://harkatnegeri.ac.id/storage/c8bc131609297a41be5710bc14a209870b475128.jpg" 
+    alt="c8bc131609297a41be5710bc14a209870b475128.jpg" 
+    class="w-full" 
+    data-aos="fade-up" data-aos-delay="200"
+  />
+</section>
+
+<section class="relative w-full pt-24 mb-20">
+  <div class="w-full px-6 lg:px-12 relative z-10">
+    <div class="flex flex-col justify-between gap-5 lg:items-center">
+      <h2 class="text-4xl font-bold text-red-700 m-0" data-aos="fade-up" data-aos-delay="200">Universitas Harkat Negeri dalam Angka</h2>
+      <h4 class="text-base font-semibold text-red-700 m-0" data-aos="fade-up" data-aos-delay="400">Fakta dan angka Universitas Harkat Negeri</h4>
+    </div>
+
+    <div class="flex flex-col md:flex-row flex-wrap justify-center py-12 w-full">
+                  <div class="p-2 w-full md:w-6/12 lg:w-2/12">
+        <div class="p-8 rounded-2xl shadow-lg hover:shadow-xl bg-white transition-all ease-in-out h-full" data-aos="fade-up" data-aos-delay="500">
+          <div class="flex flex-col gap-2 justify-center items-center">
+            <div class="w-22 h-22 rounded-full border border-dashed border-red-700 flex items-center justify-center">
+              <div class="p-3 w-20 h-20 rounded-full bg-red-700 flex items-center">
+                <img src="https://www.harkatnegeri.ac.id/img/graduation-cap-icon.svg" alt="graduate-cap" class="w-auto h-8 m-auto" />
+              </div>
+            </div>
+            <h3 class="font-bold text-xl text-red-700 m-0">3233</h3>
+            <p class="text-red-700 m-0 text-sm text-center">Jumlah Mahasiswa</p>
+          </div>
+        </div>
+      </div>
+            <div class="p-2 w-full md:w-6/12 lg:w-2/12">
+        <div class="p-8 rounded-2xl shadow-lg hover:shadow-xl bg-white transition-all ease-in-out h-full" data-aos="fade-up" data-aos-delay="500">
+          <div class="flex flex-col gap-2 justify-center items-center">
+            <div class="w-22 h-22 rounded-full border border-dashed border-red-700 flex items-center justify-center">
+              <div class="p-3 w-20 h-20 rounded-full bg-red-700 flex items-center">
+                <img src="https://www.harkatnegeri.ac.id/img/faculty-icon.svg" alt="graduate-cap" class="w-auto h-8 m-auto" />
+              </div>
+            </div>
+            <h3 class="font-bold text-xl text-red-700 m-0">4</h3>
+            <p class="text-red-700 m-0 text-sm text-center">Fakultas</p>
+          </div>
+        </div>
+      </div>
+            <div class="p-2 w-full md:w-6/12 lg:w-2/12">
+        <div class="p-8 rounded-2xl shadow-lg hover:shadow-xl bg-white transition-all ease-in-out h-full" data-aos="fade-up" data-aos-delay="500">
+          <div class="flex flex-col gap-2 justify-center items-center">
+            <div class="w-22 h-22 rounded-full border border-dashed border-red-700 flex items-center justify-center">
+              <div class="p-3 w-20 h-20 rounded-full bg-red-700 flex items-center">
+                <img src="https://www.harkatnegeri.ac.id/img/book-white-icon.svg" alt="graduate-cap" class="w-auto h-8 m-auto" />
+              </div>
+            </div>
+            <h3 class="font-bold text-xl text-red-700 m-0">22</h3>
+            <p class="text-red-700 m-0 text-sm text-center">Program Studi</p>
+          </div>
+        </div>
+      </div>
+                </div>
+  </div>
+
+  <img src="https://harkatnegeri.ac.id/img/bg-accent-red.svg" alt="bg-accent-red" class="w-full absolute bottom-5" data-aos="fade-up" data-aos-delay="1000" />
+</section>
+
+<section class="relative w-full py-12">
+  <div class="w-full px-6 lg:px-12">
+    <div class="flex flex-col lg:flex-row justify-between gap-5 items-center">
+      <h2 class="text-4xl font-bold text-red-700 m-0" data-aos="fade-up" data-aos-delay="200">Agenda Harkat Negeri</h2>
+      <h4 class="text-base font-semibold text-red-700 m-0" data-aos="fade-up" data-aos-delay="200">Kegiatan dan jadwal terdekat Universitas Harkat Negeri</h4>
+    </div>
+    <div class="flex flex-col lg:flex-row gap-5 py-12">
+            <div class="bg-white rounded-lg shadow hover:shadow-2xl w-full lg:w-4/12 overflow-hidden" data-aos="fade-up" data-aos-delay="300">
+        <img 
+          src="https://harkatnegeri.ac.id/storage/images/article_Penerimaan_Mahasiswa_Baru_Gelombang_1:_Tanggal_01–14_Agustus_2025.jpg" 
+          alt="images/article_Penerimaan_Mahasiswa_Baru_Gelombang_1:_Tanggal_01–14_Agustus_2025.jpg"
+          class="w-full h-68 aspect-square object-cover"
+        />
+        <div class="p-8">
+          <h4 class="text-2xl font-semibold leading-tight mb-5">Penerimaan Mahasiswa Baru Gelombang 1: Tanggal 01–14 Agustus 2025</h4>
+          <p class="text-sm">30 Agustus 2025 11:52:29 WIB</p>
+          <p>
+            <a href="https://harkatnegeri.ac.id/berita/penerimaan-mahasiswa-baru-gelombang-1-tanggal-01-14-agustus-2025-68b52542b4932" class="text-red-700 underline text-sm text-right">
+              <i data-lucide="arrow-right" class="w-3 inline"></i> 
+              <span>Selengkapnya</span>
+            </a>
+          </p>
+        </div>
+      </div>
+            <div class="bg-white rounded-lg shadow hover:shadow-2xl w-full lg:w-4/12 overflow-hidden" data-aos="fade-up" data-aos-delay="300">
+        <img 
+          src="https://harkatnegeri.ac.id/storage/images/article_Pengumuman_Pembukaan_Pendaftaran_Program_Beasiswa_Harkat_Negeri_2025.jpg" 
+          alt="images/article_Pengumuman_Pembukaan_Pendaftaran_Program_Beasiswa_Harkat_Negeri_2025.jpg"
+          class="w-full h-68 aspect-square object-cover"
+        />
+        <div class="p-8">
+          <h4 class="text-2xl font-semibold leading-tight mb-5">Pengumuman Pembukaan Pendaftaran Program Beasiswa Harkat Negeri 2025</h4>
+          <p class="text-sm">30 Agustus 2025 11:51:16 WIB</p>
+          <p>
+            <a href="https://harkatnegeri.ac.id/berita/pengumuman-pembukaan-pendaftaran-program-beasiswa-harkat-negeri-2025-68b2d8784f2ad" class="text-red-700 underline text-sm text-right">
+              <i data-lucide="arrow-right" class="w-3 inline"></i> 
+              <span>Selengkapnya</span>
+            </a>
+          </p>
+        </div>
+      </div>
+            <div class="bg-white rounded-lg shadow hover:shadow-2xl w-full lg:w-4/12 overflow-hidden" data-aos="fade-up" data-aos-delay="300">
+        <img 
+          src="https://harkatnegeri.ac.id/storage/images/article_Pengumuman_Resmi:_Perubahan_Sistem_Informasi_Akademik_ke_HarkatLink_2.0.jpg" 
+          alt="images/article_Pengumuman_Resmi:_Perubahan_Sistem_Informasi_Akademik_ke_HarkatLink_2.0.jpg"
+          class="w-full h-68 aspect-square object-cover"
+        />
+        <div class="p-8">
+          <h4 class="text-2xl font-semibold leading-tight mb-5">Pengumuman Resmi: Perubahan Sistem Informasi Akademik ke HarkatLink 2.0</h4>
+          <p class="text-sm">30 Agustus 2025 11:49:23 WIB</p>
+          <p>
+            <a href="https://harkatnegeri.ac.id/berita/pengumuman-resmi-perubahan-sistem-informasi-akademik-ke-harkatlink-20-68b2d8836f4fa" class="text-red-700 underline text-sm text-right">
+              <i data-lucide="arrow-right" class="w-3 inline"></i> 
+              <span>Selengkapnya</span>
+            </a>
+          </p>
+        </div>
+      </div>
+          </div>
+    <div class="flex justify-center" data-aos="fade-up" data-aos-delay="500">
+      <a 
+        href="https://harkatnegeri.ac.id/agenda" 
+        class="flex items-center gap-3 p-2 px-4 rounded bg-red-700 hover:bg-red-500 text-beige-200"
+      >
+        <i data-lucide="arrow-right" class="w-4"></i>
+        <span>Lihat Semua Agenda</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="relative">
+  <img 
+    src="https://harkatnegeri.ac.id/storage/images/cta_banner1755509576.jpg" 
+    alt="images/cta_banner1755509576.jpg" 
+    class="w-full" 
+    data-aos="fade-up" data-aos-delay="200"
+  />
+</section>
+
+<section class="relative w-full bg-beige-500">
+  <div class="w-full px-6 lg:px-12 relative overflow-hidden">
+    <div class="absolute top-0 left-0 w-full h-full px-6 lg:px-12">
+      <img 
+        src="https://harkatnegeri.ac.id/img/bg-accent-beige.png" 
+        alt="bg-accent-beige.png"
+        class="w-full h-full lg:h-auto"
+        data-aos="fade-up" data-aos-delay="200"
+      />
+    </div>
+    <div class="relative py-12 lg:py-32 z-10">
+      <div class="flex flex-col gap-5 items-center justify-center h-full w-full">
+        <h4 class="text-center text-base md:text-xl font-normal m-0 text-red-700" data-aos="fade-up" data-aos-delay="200">Membentuk pemimpin masa depan</h4>
+        <h2 class="text-center text-3xl md:text-4xl lg:text-5xl font-bold text-red-700 mb-3" data-aos="fade-up" data-aos-delay="300">Come Join Us!</h2>
+        <div class="flex flex-col lg:flex-row gap-5 justify-center">
+          <a 
+            href="https://pmb.harkatnegeri.ac.id/" 
+            class="flex items-center gap-3 p-2 px-4 rounded bg-red-700 hover:bg-red-500 text-beige-200"
+            data-aos="fade-up" data-aos-delay="400"
+          >
+            <i data-lucide="arrow-right" class="w-4"></i>
+            <span>Daftar Sekarang</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <footer class="relative bg-red-700 py-12 text-white">
+      <div class="w-full px-6 lg:px-12 flex flex-col lg:flex-row items-start gap-5">
+        <div class="w-full lg:w-10/12">
+          <div class="block mb-5">
+            <h4 class="font-semibold text-xl">Address</h4>
+          </div>
+          <div class="flex flex-col lg:flex-row gap-2 lg:gap-20">
+            <div class="w-full lg:w-4/12">
+                                          <div class="mb-5">
+                <p class="font-semibold text-sm !mb-1">Kampus Mataram</p>
+                <p class="text-sm m-0">Jl. Mataram No.9, Pesurungan Lor, Kec. Margadana, Kota Tegal, Jawa Tengah 52147</p>
+              </div>
+                                                        <div class="mb-5">
+                <p class="font-semibold text-sm !mb-1">Kampus Pendidikan</p>
+                <p class="text-sm m-0">Jl. Pendidikan No.1, Pesurungan Lor, Kec. Margadana, Kota Tegal, Jawa Tengah 52142</p>
+              </div>
+                                                                    </div>
+            <div class="w-full lg:w-4/12">
+                                                                                                  <div class="mb-5">
+                <p class="font-semibold text-sm !mb-1">Kampus Kalisoga</p>
+                <p class="text-sm m-0">Desa Slatri, Kabupaten Brebes, Jawa Tengah 52262</p>
+              </div>
+                                                        <div class="mb-5">
+                <p class="font-semibold text-sm !mb-1">Telepon</p>
+                <p class="text-sm !m-0">
+                  <img src="https://dev.harkatnegeri.ac.id/img/telephone.svg" width="16" height="16" class="inline-block mr-1"/>
+                  Hotline Konseling: <a href="tel:6287722112002">+62 877-2211-2002</a>
+                </p>
+              </div>
+                          </div>
+            <div class="w-full lg:w-4/12">
+              <div class="mb-5">
+                <p class="font-semibold text-sm !mb-1">Follow Us</p>
+                <div class="flex gap-3 items-center mt-3">
+                                    <a href="https://www.instagram.com" target="_blank" title="Instagram">
+                    <img src="https://harkatnegeri.ac.id/img/instagram.svg" alt="Instagram" class="w-auto h-8" />
+                  </a>
+                                    <a href="https://www.facebook.com" target="_blank" title="Facebook">
+                    <img src="https://harkatnegeri.ac.id/img/facebook.svg" alt="Instagram" class="w-auto h-8" />
+                  </a>
+                                    <a href="https://www.linkedin.com/" target="_blank" title="Linkedin">
+                    <img src="https://harkatnegeri.ac.id/img/linkedin.svg" alt="Instagram" class="w-auto h-8" />
+                  </a>
+                                    <a href="https://youtube.com" target="_blank" title="Youtube">
+                    <img src="https://harkatnegeri.ac.id/img/youtube.svg" alt="Instagram" class="w-auto h-8" />
+                  </a>
+                                  </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="w-full lg:w-2/12">
+          <div class="w-full">
+            <h4 class="font-semibold text-xl mb-5">Quick Links</h4>
+            <div class="flex flex-col gap-5 text-sm">
+                                          <a href="https://harkatnegeri.ac.id">Beranda</a>
+                                                        <a href="https://harkatnegeri.ac.id/tentang-kami">Tentang Kami</a>
+                                                        <a href="https://harkatnegeri.ac.id/akademik">Akademik</a>
+                                                        <a href="https://harkatnegeri.ac.id/kemahasiswaan">Layanan Kemahasiswaan</a>
+                                                                                                                            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div id="google_translate_element" style="display: none;"></div>
+  <script>
+    const buttonDropdownLang = document.getElementById('showDropdownLang');
+    const dropdownLang = document.getElementById('dropdownLang');
+    const langActive = document.getElementById('langActive');
+    const changeLangButton = document.querySelectorAll('.change-language');
+
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'id',
+        includedLanguages: 'en,id',
+        layout: google.translate.TranslateElement.InlineLayout.DEFAULT,
+        autoDisplay: true
+      }, 'google_translate_element');
+
+      const match = document.cookie.match(/(^|;) ?googtrans=([^;]*)(;|$)/);
+      if (match) {
+        const parts = decodeURIComponent(match[2]).split('/');
+        const getLang = parts[2] || null;
+        // change lang active text
+        langActive.innerHTML = getLang === 'en' ? 'English' : 'Indonesia';
+      }
+    }    
+
+    buttonDropdownLang.addEventListener('click', function() {
+      dropdownLang.classList.toggle('hidden');
+      dropdownLang.classList.toggle('flex');
+    })
+
+    changeLangButton.forEach(function(element) {
+      element.addEventListener('click', function() {
+        var selectedLanguage = this.getAttribute('data-id');
+        if (selectedLanguage) {
+          var googleTranslateSelect = document.querySelector('.goog-te-combo');
+          if (googleTranslateSelect) {
+            googleTranslateSelect.value = selectedLanguage;
+            googleTranslateSelect.dispatchEvent(new Event('change'));
+            
+            // hidden dropdown
+            dropdownLang.classList.remove('flex');
+            dropdownLang.classList.add('hidden');
+
+            // change lang active text
+            langActive.innerHTML = selectedLanguage === 'en' ? 'English' : 'Indonesia';
+          }
+        }
+      });
+    });
+  </script>
+  <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>
